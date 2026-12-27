@@ -46,6 +46,11 @@ with the dad/airport-pickup draft first. Five mutations were then
 blind-judged against the original and the strongest decoy; the variant
 adding "11:40pm / Gate B" won. See `SESSION.md` for the full record.
 
+
+Editor revision at submission time (2026-12-27): entrypoint rewritten
+in a plainer style; the entry line is byte-identical to the blind-judged
+final above.
+
 ## License
 
 MIT — see `LICENSE`.
