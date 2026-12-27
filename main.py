@@ -1,7 +1,8 @@
 """Typing Dots, Then Nothing — one-line entry writer.
 
 Submission-time editor pass (2026-12-27): the entrypoint was
-rewritten once more for plainness after a local run; the joke
+rewritten once more for plainness after a local run, then
+touched up in a second pass; the joke
 itself is unchanged, character for character, from the version
 that won the blind rounds.
 """
